@@ -1,0 +1,5 @@
+user=input("Enter the name of the file:\n")
+file=open(user, "r")
+contents=file.read()
+file.close()
+print("The content of the file is: ", "\"", contents, "\"", sep="")
